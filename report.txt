@@ -1,0 +1,2 @@
+===== LOG REPORT =====
+ WARN: 0  ERROR: 3  INFO: 3 

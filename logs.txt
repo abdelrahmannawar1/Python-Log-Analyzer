@@ -1,0 +1,8 @@
+[INFO] System started
+[ERROR] Sensor disconnected
+[WARNING] Battery level is low
+[INFO] Temperature sensor initialized
+[ERROR] Communication failed
+[INFO] Data received successfully
+[WARNING] High temperature detected
+[ERROR] Motor failure
